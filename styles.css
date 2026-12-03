@@ -1,0 +1,392 @@
+
+/* -------------------------------------------------- */
+    /* MAIN STYLES */
+/* -------------------------------------------------- */
+
+body {
+    background: rgb(18, 18, 18);
+    margin-top: 5%;
+    margin-bottom: 8%;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+p {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(213, 213, 213);
+    text-indent: 55px;
+}
+
+footer {
+    padding-top: 6%;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+    text-align: center;
+    color: rgb(213, 213, 213);
+}
+
+.header {
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-family: "pf-pixelscript", sans-serif;
+    font-style: normal;
+    font-size: 72px;
+    color: white;
+}
+
+.header2 {
+    color: white;
+    font-family: "pf-pixelscript", sans-serif;
+    font-style: normal;
+    font-size: 36px;
+    color: white;
+}
+
+/* .indextext {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(213, 213, 213);
+    vertical-align: middle;
+} */
+
+.column {
+    float: left;
+    width: 33.33%;
+}
+
+.column2 {
+    float: left;
+    width: 50%;
+}
+
+.row {
+    padding-top: 0px;
+    padding-bottom: 20px;
+}
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.itch-embed {
+    align-items: center;
+    text-align: center;
+}
+
+html {
+    scroll-behavior: smooth;
+	container-type: scroll-state;
+    container-name: scroller;
+}
+
+@container scroller (scrollable: top) {
+    .to-top {
+      translate: 0 0;
+    }
+  }
+
+
+/* -------------------------------------------------- */
+    /* NAVBAR STYLES */
+/* -------------------------------------------------- */
+
+.divider {
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    display:inline;
+}
+.navbar {
+    text-align: center;
+    /* margin-left: 10%; */
+}
+
+.navbar-link{
+    text-align: center;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(196, 196, 196);
+    padding: 42px;
+    text-decoration: none;
+}
+
+.navbar-link:hover {
+    color: rgb(99, 99, 99);
+}
+
+.navbar-link:active {
+    color: rgb(213, 213, 213);
+}
+
+.center {
+    text-align: center;
+}
+
+
+/* DROPDOWN STUFF */
+
+/* Dropdown Button */
+.dropbtn {
+    background-color: #3a3a3a00;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(196, 196, 196);
+    padding: 12px 50px;
+    font-size: 18px;
+    border: none;
+    text-align: center;
+  }
+  
+  /* The container <div> - needed to position the dropdown content */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  /* Dropdown Content (Hidden by Default) */
+  .dropdown-content {
+    text-align: center;
+    display: none;
+    position: absolute;
+    background-color: #373737;
+    min-width: 150px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+  }
+  
+  /* Links inside the dropdown */
+  .dropdown-content a {
+    text-indent: 0px;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(196, 196, 196);
+    padding: 12px 12px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  /* Change color of dropdown links on hover */
+  .dropdown-content a:hover {background-color: rgb(99, 99, 99);}
+  
+  /* Show the dropdown menu on hover */
+  .dropdown:hover .dropdown-content {display: block;}
+  
+  /* Change the background color of the dropdown button when the dropdown content is shown */
+  .dropdown:hover .dropbtn {color: rgb(99, 99, 99);}
+
+
+/* -------------------------------------------------- */
+    /* TEXT STYLES */
+/* -------------------------------------------------- */
+.ym {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    font-style: italic;
+    text-align: center;
+    color: rgb(156, 156, 156);
+    text-decoration: none;
+    padding-bottom: 20px;
+}
+
+.return {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(196, 196, 196);
+    text-decoration: none;
+    padding-bottom: 20px;
+    
+    margin-left: -20%;
+    margin-right: -20%;
+    margin-top: -10%
+}
+
+.return:hover {
+    color:rgb(99, 99, 99);
+}
+
+.to-top {
+    text-align: center;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: rgb(156, 156, 156);
+    text-decoration: none;
+    padding-bottom: 20px;
+}
+
+.to-top:hover {
+    color:rgb(59, 59, 59);
+}
+
+.main-code-link {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    /* font-style: italic; */
+    font-size: 28px;
+    text-align: center;
+    color: rgb(190, 190, 190);
+    text-decoration: none;
+    padding-bottom: 20px;
+}
+
+.main-code-link:hover {
+    color:rgb(59, 59, 59);
+}
+.code-link {
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    color: rgb(156, 156, 156);
+    text-decoration: none;
+    padding-bottom: 20px;
+}
+
+.code-link:hover {
+    color:rgb(59, 59, 59);
+}
+
+
+
+/* -------------------------------------------------- */
+    /* IMAGE/VIDEO STYLES */
+/* -------------------------------------------------- */
+@media screen and (max-width: 1200px) {
+  .column {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+    .column2 {
+      width: 100%;
+    }
+  }
+  
+
+.top-img {
+    /* margin:auto; */
+    max-width: 98vw;
+    height: auto;
+    margin-top: -7%;
+    margin-left: -25%;
+    margin-right: -25%;
+    margin-bottom: -55%
+}
+
+.single-img {
+    display: block;
+    margin-inline: auto;
+    max-width: 60vw;
+    max-height: 50vw;
+}
+
+.single-img:hover {
+    opacity: 0.7;
+}
+
+.big-img {
+    max-width: 140%;
+    height: auto;
+    margin-left: -20%;
+    margin-right: -20%;
+}
+
+.gallery-img {
+    display: block;
+    margin: auto;
+    object-fit: cover;
+    max-width: 250px;
+    height: 250px;
+}
+
+.gallery-img:hover {
+    opacity: 0.7;
+}
+
+.column-img {
+    object-fit: cover;
+    vertical-align: center;
+    text-align: center;
+    margin: auto;
+    max-width: 300px;
+    height: auto;
+}
+
+.column-img:hover {
+    opacity: 0.7;
+}
+
+.column2-img {
+    display: block;
+    margin: auto;
+    /* object-fit: cover; */
+    max-width: 420px;
+    max-height: 420px;
+}
+
+.column2-img:hover{
+    display: block;
+    margin: auto;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+
+
+/* ANIMATED INDEX */
+@keyframes fadeInUp {
+    0% {
+      transform: translateY(10%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0%);
+      opacity: 1;
+    }
+  }
+  
+.indextext {
+    animation: 1.5s fadeInUp;
+
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(213, 213, 213);
+    vertical-align: middle;
+  }
+
+
+
+/* -------------------------------------------------- */
+    /* HARRY STYLES */
+/* -------------------------------------------------- */
+/* watermelon sugar high :thinking: */
